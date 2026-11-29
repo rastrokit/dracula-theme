@@ -1,5 +1,11 @@
 # @mr-tick/dracula-theme
 
+## 0.3.4
+
+### Patch Changes
+
+- b46aee4: Atualiza o nome exibido do produto para Rastro.
+
 ## 0.3.3
 
 ### Patch Changes
