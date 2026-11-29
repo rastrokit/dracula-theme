@@ -3,9 +3,9 @@ name: Dracula
 version: 0.3.3
 capabilities:
   - theme
-author: Mr. Tick
+author: Rastro
 shortDescription: Dracula theme with light and dark palettes
-description: Customize Mr. Tick with Dracula colors while preserving the application's light and dark modes.
+description: Customize Rastro with Dracula colors while preserving the application's light and dark modes.
 iconUrl: https://raw.githubusercontent.com/rastrokit/dracula-theme/main/icon.png
 sourceUrl: https://github.com/rastrokit/dracula-theme
 homepage: https://github.com/rastrokit/dracula-theme#readme
