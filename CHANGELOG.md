@@ -1,5 +1,11 @@
 # @mr-tick/dracula-theme
 
+## 0.3.5
+
+### Patch Changes
+
+- ce3260c: Atualiza dependência `@rastrokit/sdk` para `^0.16.0`.
+
 ## 0.3.4
 
 ### Patch Changes
