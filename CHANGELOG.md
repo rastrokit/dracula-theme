@@ -1,5 +1,11 @@
 # @mr-tick/dracula-theme
 
+## 0.4.0
+
+### Minor Changes
+
+- 87e4a52: Upgrade `@rastrokit/sdk` to `^0.17.0` for compatibility with Rastro Desktop 0.18+.
+
 ## 0.3.5
 
 ### Patch Changes
