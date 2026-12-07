@@ -1,6 +1,6 @@
 id: mistertick-dracula
 name: Dracula
-version: 0.4.0
+version: 0.4.1
 capabilities:
   - theme
 author: Rastro
@@ -15,16 +15,24 @@ tags:
   - dark
   - light
 tier: free
-downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.0/mistertick-dracula-0.4.0.tladdon
+downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.1/mistertick-dracula-0.4.1.tladdon
 requiredApiVersion: '>=0.18.0'
-releaseDate: '2026-12-06'
+releaseDate: '2026-12-07'
 changelog:
   - Release 0.1.0
 packages:
+  - version: 0.4.1
+    requiredApiVersion: '>=0.18.0'
+    releaseDate: '2026-12-07'
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.1/mistertick-dracula-0.4.1.tladdon
+    sha256: 4dfc216c6134a03be403aeec46826c132a52389b273375c83f514e20a42b7e1b
+    size: 23064
+    changelog:
+      - Release 0.1.0
   - version: 0.4.0
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.0/mistertick-dracula-0.4.0.tladdon
     requiredApiVersion: '>=0.17.0'
     releaseDate: '2026-12-06'
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.0/mistertick-dracula-0.4.0.tladdon
     sha256: 88369a61418bc76dcf9e00aec4016456202a4b2b37133174d3781d8f9852aba7
     size: 23007
     changelog:
@@ -94,5 +102,5 @@ packages:
     changelog:
       - Release 0.1.0
 main: dist/index.js
-sha256: 88369a61418bc76dcf9e00aec4016456202a4b2b37133174d3781d8f9852aba7
-size: 23007
+sha256: 4dfc216c6134a03be403aeec46826c132a52389b273375c83f514e20a42b7e1b
+size: 23064
