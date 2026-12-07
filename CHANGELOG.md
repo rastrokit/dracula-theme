@@ -1,5 +1,11 @@
 # @mr-tick/dracula-theme
 
+## 0.4.1
+
+### Patch Changes
+
+- 1f1327a: Upgrade `@rastrokit/sdk` to `^0.18.0`.
+
 ## 0.4.0
 
 ### Minor Changes
