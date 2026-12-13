@@ -829,23 +829,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mr-tick/dracula-theme@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "@mr-tick/dracula-theme@workspace:."
-  dependencies:
-    "@changesets/cli": "npm:^2.29.6"
-    "@eslint/js": "npm:^9.25.1"
-    "@rastrokit/sdk": "npm:^0.19.0"
-    "@types/node": "npm:^22.15.0"
-    eslint: "npm:^9.25.1"
-    globals: "npm:^16.0.0"
-    tsup: "npm:^8.5.0"
-    typescript: "npm:^5.8.3"
-    typescript-eslint: "npm:^8.30.1"
-    vitest: "npm:^3.0.0"
-  languageName: unknown
-  linkType: soft
-
 "@napi-rs/lzma-linux-x64-gnu@npm:1.5.1":
   version: 1.5.1
   resolution: "@napi-rs/lzma-linux-x64-gnu@npm:1.5.1"
@@ -879,6 +862,23 @@ __metadata:
   checksum: 10c0/db9de047c3bb9b51f9335a7bb46f4fcfb6829fb628318c12115fbaf7d369bfce71c15b103d1fc3b464812d936220ee9bc1c8f762d032c9f6be9acc99249095b1
   languageName: node
   linkType: hard
+
+"@rastrokit/dracula-theme@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "@rastrokit/dracula-theme@workspace:."
+  dependencies:
+    "@changesets/cli": "npm:^2.29.6"
+    "@eslint/js": "npm:^9.25.1"
+    "@rastrokit/sdk": "npm:^0.19.0"
+    "@types/node": "npm:^22.15.0"
+    eslint: "npm:^9.25.1"
+    globals: "npm:^16.0.0"
+    tsup: "npm:^8.5.0"
+    typescript: "npm:^5.8.3"
+    typescript-eslint: "npm:^8.30.1"
+    vitest: "npm:^3.0.0"
+  languageName: unknown
+  linkType: soft
 
 "@rastrokit/sdk@npm:^0.19.0":
   version: 0.19.0

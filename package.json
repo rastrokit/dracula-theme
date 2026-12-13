@@ -1,5 +1,5 @@
 {
-  "name": "@mr-tick/dracula-theme",
+  "name": "@rastrokit/dracula-theme",
   "version": "0.4.2",
   "private": true,
   "description": "Dracula theme for Rastro, with light and dark palettes.",

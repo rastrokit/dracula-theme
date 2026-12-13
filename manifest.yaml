@@ -1,4 +1,4 @@
-id: mistertick-dracula
+id: rastrokit-dracula
 name: Dracula
 version: 0.4.2
 capabilities:
@@ -16,7 +16,7 @@ tags:
   - light
 tier: free
 main: dist/index.js
-downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.2/mistertick-dracula-0.4.2.tladdon
+downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.2/rastrokit-dracula-0.4.2.tladdon
 requiredApiVersion: '>=0.19.0'
 releaseDate: '2026-12-13'
 changelog:
@@ -25,13 +25,13 @@ packages:
   - version: 0.4.2
     requiredApiVersion: '>=0.19.0'
     releaseDate: '2026-12-13'
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.2/mistertick-dracula-0.4.2.tladdon
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.2/rastrokit-dracula-0.4.2.tladdon
     sha256: 620ca173db44bbc261ff5d51e6c205270f6bef3f174e86d2e55f79a982584a9f
     size: 23119
     changelog:
       - Release 0.1.0
   - version: 0.4.1
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.1/mistertick-dracula-0.4.1.tladdon
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.1/rastrokit-dracula-0.4.1.tladdon
     requiredApiVersion: '>=0.18.0'
     releaseDate: '2026-12-07'
     sha256: 4dfc216c6134a03be403aeec46826c132a52389b273375c83f514e20a42b7e1b
@@ -39,7 +39,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.4.0
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.0/mistertick-dracula-0.4.0.tladdon
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.0/rastrokit-dracula-0.4.0.tladdon
     requiredApiVersion: '>=0.17.0'
     releaseDate: '2026-12-06'
     sha256: 88369a61418bc76dcf9e00aec4016456202a4b2b37133174d3781d8f9852aba7
@@ -47,7 +47,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.3.5
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.3.5/mistertick-dracula-0.3.5.tladdon
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.3.5/rastrokit-dracula-0.3.5.tladdon
     requiredApiVersion: '>=0.16.0'
     releaseDate: '2026-12-04'
     sha256: dbf7588071071b60aa484cbc3ef7edfcf3fe00bfa8f8873238e883ef6fa84477
@@ -55,7 +55,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.3.4
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.3.4/mistertick-dracula-0.3.4.tladdon
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.3.4/rastrokit-dracula-0.3.4.tladdon
     requiredApiVersion: '>=0.15.2'
     releaseDate: '2026-11-29'
     sha256: 997a2141f9b9fa4f7ca6fda44d91dd95793ccb368a35fbce5634ca635e1953e6
@@ -63,7 +63,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.3.3
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.3.3/mistertick-dracula-0.3.3.tladdon
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.3.3/rastrokit-dracula-0.3.3.tladdon
     requiredApiVersion: '>=0.15.0'
     releaseDate: '2026-11-17'
     sha256: b152ec81058542ab8e84fc1c6526b9773edd11392eef406b1ff511b4e7478f04
@@ -71,7 +71,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.3.2
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.3.2/mistertick-dracula-0.3.2.tladdon
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.3.2/rastrokit-dracula-0.3.2.tladdon
     requiredApiVersion: '>=0.14.0'
     releaseDate: '2026-11-05'
     sha256: a686bce4ca08e309a46efe48cb197d6753d91b5e98732109553290f943e43848
@@ -79,7 +79,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.3.1
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.3.1/mistertick-dracula-0.3.1.tladdon
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.3.1/rastrokit-dracula-0.3.1.tladdon
     requiredApiVersion: '>=0.13.0'
     releaseDate: '2026-10-26'
     sha256: c9ced39ab4200bbce9616f1ce34d38231fcdeebe910ae65ad430b482fceffb33
@@ -87,7 +87,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.3.0
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.3.0/mistertick-dracula-0.3.0.tladdon
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.3.0/rastrokit-dracula-0.3.0.tladdon
     requiredApiVersion: '>=0.12.0'
     releaseDate: '2026-10-24'
     sha256: 22c8e93a87149f5987c9a2986ed9c8d577302822cdc787789d261fe5b1898446
@@ -95,7 +95,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.2.0
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.2.0/mistertick-dracula-0.2.0.tladdon
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.2.0/rastrokit-dracula-0.2.0.tladdon
     requiredApiVersion: '>=0.11.0'
     releaseDate: '2026-10-23'
     sha256: 22dc6a95ae3dc711aa3243d0385030907fba5eead13252b3c40c13ea11ac7fc2
@@ -103,7 +103,7 @@ packages:
     changelog:
       - Release 0.1.0
   - version: 0.1.0
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.1.0/mistertick-dracula-0.1.0.tladdon
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.1.0/rastrokit-dracula-0.1.0.tladdon
     requiredApiVersion: '>=0.11.0'
     releaseDate: '2026-10-22'
     sha256: cf1613e3aaf0eaed8e6f45fd1bec1c798325d80aa30e1c1072db7e5601cd2abe
