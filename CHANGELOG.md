@@ -1,5 +1,11 @@
 # @mr-tick/dracula-theme
 
+## 0.4.3
+
+### Patch Changes
+
+- 512147f: Rename addon ID and package scope from mistertick-dracula/@mr-tick to rastrokit-dracula/@rastrokit.
+
 ## 0.4.2
 
 ### Patch Changes
