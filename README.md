@@ -40,7 +40,7 @@ For subsequent releases, run `yarn changeset`, describe the change and commit th
 
 ## Identity
 
-- Addon ID: `mistertick-dracula`
+- Addon ID: `rastrokit-dracula`
 - Local theme ID: `dracula`
 - Distribution: free, through GitHub Releases and the Rastro addon catalog
 - [SDK reference](https://www.rastrokit.dev/docs)
