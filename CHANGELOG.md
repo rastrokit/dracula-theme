@@ -1,5 +1,12 @@
 # @mr-tick/dracula-theme
 
+## 0.4.4
+
+### Patch Changes
+
+- 78f25f2: Atualiza @rastrokit/sdk e
+  equiredApiVersion para >=0.20.0.
+
 ## 0.4.3
 
 ### Patch Changes
