@@ -17,13 +17,13 @@ tags:
 tier: free
 main: dist/index.js
 downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.3/rastrokit-dracula-0.4.3.tladdon
-requiredApiVersion: '>=0.19.0'
+requiredApiVersion: '>=0.20.0'
 releaseDate: '2026-12-13'
 changelog:
   - Release 0.1.0
 packages:
   - version: 0.4.3
-    requiredApiVersion: '>=0.19.0'
+    requiredApiVersion: '>=0.20.0'
     releaseDate: '2026-12-13'
     downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.3/rastrokit-dracula-0.4.3.tladdon
     sha256: 9caf28194cb1d84620627b6ccee1f6e0981afb2de8b34e5b89009e0bf48d4c6e
@@ -32,7 +32,7 @@ packages:
       - Release 0.1.0
   - version: 0.4.2
     downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.2/rastrokit-dracula-0.4.2.tladdon
-    requiredApiVersion: '>=0.19.0'
+    requiredApiVersion: '>=0.20.0'
     releaseDate: '2026-12-13'
     sha256: 620ca173db44bbc261ff5d51e6c205270f6bef3f174e86d2e55f79a982584a9f
     size: 23119
