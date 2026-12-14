@@ -1,5 +1,11 @@
 # @mr-tick/dracula-theme
 
+## 0.4.5
+
+### Patch Changes
+
+- 4b3e0b2: Sign the catalog receipt embedded in official release packages so the desktop can verify the addon tier and files.
+
 ## 0.4.4
 
 ### Patch Changes
