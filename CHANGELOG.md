@@ -1,5 +1,11 @@
 # @mr-tick/dracula-theme
 
+## 0.4.6
+
+### Patch Changes
+
+- cb55147: Update @rastrokit/sdk dependency to ^0.21.0.
+
 ## 0.4.5
 
 ### Patch Changes
