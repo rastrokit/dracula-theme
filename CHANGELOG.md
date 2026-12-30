@@ -1,5 +1,11 @@
 # @mr-tick/dracula-theme
 
+## 0.4.8
+
+### Patch Changes
+
+- 821676b: Update `@rastrokit/sdk` to `^0.23.0` and `requiredApiVersion` to `>=0.23.0`.
+
 ## 0.4.7
 
 ### Patch Changes
