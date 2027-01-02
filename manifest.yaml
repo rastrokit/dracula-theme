@@ -1,6 +1,6 @@
 id: rastrokit-dracula
 name: Dracula
-version: 0.4.8
+version: 0.4.9
 capabilities:
   - theme
 author: Rastro
@@ -16,16 +16,24 @@ tags:
   - light
 tier: free
 main: dist/index.js
-downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.8/rastrokit-dracula-0.4.8.tladdon
+downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.9/rastrokit-dracula-0.4.9.tladdon
 requiredApiVersion: '>=0.24.0'
-releaseDate: '2026-12-30'
+releaseDate: '2027-01-02'
 changelog:
   - Release 0.1.0
 packages:
+  - version: 0.4.9
+    requiredApiVersion: '>=0.24.0'
+    releaseDate: '2027-01-02'
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.9/rastrokit-dracula-0.4.9.tladdon
+    sha256: 3b74eed4f0f5a834f42ad5a112daf2c69777ceb0068717b03d3cea8e1589f6b9
+    size: 24596
+    changelog:
+      - Release 0.1.0
   - version: 0.4.8
+    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.8/rastrokit-dracula-0.4.8.tladdon
     requiredApiVersion: '>=0.24.0'
     releaseDate: '2026-12-30'
-    downloadUrl: https://github.com/rastrokit/dracula-theme/releases/download/v0.4.8/rastrokit-dracula-0.4.8.tladdon
     sha256: 999648d7e0dab4ab36aa4ef584e2265d36a6789aaffc5eff88e6df8aa228a3d2
     size: 24537
     changelog:
@@ -158,5 +166,5 @@ packages:
     size: 22445
     changelog:
       - Release 0.1.0
-sha256: 999648d7e0dab4ab36aa4ef584e2265d36a6789aaffc5eff88e6df8aa228a3d2
-size: 24537
+sha256: 3b74eed4f0f5a834f42ad5a112daf2c69777ceb0068717b03d3cea8e1589f6b9
+size: 24596
