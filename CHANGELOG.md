@@ -1,5 +1,12 @@
 # @mr-tick/dracula-theme
 
+## 0.4.9
+
+### Patch Changes
+
+- e46fcfb: Update @rastrokit/sdk to ^0.24.0 and
+  equiredApiVersion to >=0.24.0.
+
 ## 0.4.8
 
 ### Patch Changes
